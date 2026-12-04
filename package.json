@@ -1,0 +1,63 @@
+{
+  "name": "bitbake-hover",
+  "displayName": "BitBake Highlight & Hover",
+  "description": "BitBake / Yocto syntax highlighting, a file icon for BitBake files, and hover documentation for variables, tasks, classes, keywords and operators.",
+  "version": "0.2.1",
+  "publisher": "otanoh",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/oliviertanoh/vscode-bitbake-hover.git"
+  },
+  "bugs": {
+    "url": "https://github.com/oliviertanoh/vscode-bitbake-hover/issues"
+  },
+  "homepage": "https://github.com/oliviertanoh/vscode-bitbake-hover#readme",
+  "icon": "icons/icon.png",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "keywords": [
+    "bitbake",
+    "yocto",
+    "openembedded"
+  ],
+  "main": "./extension.js",
+  "activationEvents": [],
+  "contributes": {
+    "languages": [
+      {
+        "id": "bitbake",
+        "aliases": [
+          "BitBake",
+          "bitbake"
+        ],
+        "extensions": [
+          ".bb",
+          ".bbappend",
+          ".bbclass",
+          ".inc",
+          ".conf"
+        ],
+        "configuration": "./language-configuration.json",
+        "icon": {
+          "light": "./icons/bitbake.svg",
+          "dark": "./icons/bitbake.svg"
+        }
+      }
+    ],
+    "grammars": [
+      {
+        "language": "bitbake",
+        "scopeName": "source.bb",
+        "path": "./syntaxes/bitbake.tmLanguage.json"
+      }
+    ]
+  },
+  "scripts": {
+    "package": "npx --yes @vscode/vsce package"
+  }
+}
