@@ -7,7 +7,7 @@ Lightweight BitBake / Yocto Project support for VS Code.
 - **Syntax highlighting** for `.bb`, `.bbappend`, `.bbclass`, `.inc` and `.conf` files
   (grammar from *Simple Bitbake Syntax Highlight* by MicroHobby, MIT).
 - **File icon** for BitBake files.
-- **Hover documentation**, like the C/C++ extension:
+- **Hover documentation**:
   - ~260 variables (`SRC_URI`, `DEPENDS`, `RDEPENDS`, `WORKDIR`, `S`, `D`, `bindir`, `IMAGE_INSTALL`, `KERNEL_DEVICETREE`…)
   - tasks (`do_install`, `do_deploy`…)
   - classes after `inherit` (`cmake`, `systemd`, `update-rc.d`…)
